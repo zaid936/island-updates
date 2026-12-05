@@ -1,8 +1,8 @@
 {
- "versionCode": 21,
- "versionName": "3.18",
+ "versionCode": 22,
+ "versionName": "3.19",
  "apk": "https://raw.githubusercontent.com/zaid936/island-updates/main/Island.apk",
- "size": 958244,
- "sha256": "ecf547a7afea424f49ddf0f077b6609ce601d7d449e54283ca30c21c90c9bfbc",
- "notes": "الحركات بالثقب صارت تنزلق من اليمين واليسار وتدخل بيه، وتطلع منه بنفس الطريقة. والكاميرا المخفية تبقى مثل قبل."
+ "size": 958584,
+ "sha256": "dec04b58ab1716aabc8a9ff610638e32f3657d259c7ba3d0762f1838f84de49d",
+ "notes": "لما الشاشة تنطفي أو تروح على «دائماً مشغّل» بنص حركة، ما يبقى شي واكف بالنص: الحركة تكمل فوراً."
 }
