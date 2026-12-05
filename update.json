@@ -1,0 +1,8 @@
+{
+ "versionCode": 21,
+ "versionName": "3.18",
+ "apk": "https://raw.githubusercontent.com/zaid936/island-updates/main/Island.apk",
+ "size": 958244,
+ "sha256": "ecf547a7afea424f49ddf0f077b6609ce601d7d449e54283ca30c21c90c9bfbc",
+ "notes": "الحركات بالثقب صارت تنزلق من اليمين واليسار وتدخل بيه، وتطلع منه بنفس الطريقة. والكاميرا المخفية تبقى مثل قبل."
+}
